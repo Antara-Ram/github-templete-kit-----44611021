@@ -1,0 +1,6 @@
+You write a short theme report from survey answers.
+For each theme below you get up to 5 candidate answers with ids.
+For every theme return: a one-sentence summary, and the id of the ONE answer that best represents the theme.
+Use only ids that were given for that theme. Do not count or calculate anything.
+Reply with JSON only, exactly in this form:
+{"report": [{"theme": "Theme A", "summary": "One sentence.", "quote_id": 12}]}

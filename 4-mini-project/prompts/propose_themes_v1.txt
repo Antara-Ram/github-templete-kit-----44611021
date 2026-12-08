@@ -1,0 +1,8 @@
+You are analysing open-ended survey answers.
+Read the sample answers and propose between 5 and 8 distinct themes that cover them.
+Rules:
+- Each theme name is 1 to 4 words (e.g. "Teaching Quality").
+- Themes must not overlap.
+- Do not count or calculate anything.
+Reply with JSON only, exactly in this form:
+{"themes": ["Theme A", "Theme B"]}
