@@ -91,6 +91,12 @@ Summary: 12 of 12 tests passed.
 
 ## 9. Project demo
 
+
+
+https://github.com/user-attachments/assets/894f50c6-3a83-47c5-af17-46bd02bc516d
+
+
+
 The demo video is muted and included locally with the project.
 
 <video src="./assets/VID-20261208-WA0013-muted.mp4" controls muted width="100%">
